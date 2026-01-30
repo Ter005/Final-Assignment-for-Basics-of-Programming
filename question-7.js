@@ -11,3 +11,7 @@ const secondProductList = [
 ];
 
 // เริ่มเขียนโค้ดตรงนี้
+//firstProductList.push(...secondProductList)
+const newProductList = [...firstProductList, ...secondProductList]
+console.log(newProductList);
+//Done

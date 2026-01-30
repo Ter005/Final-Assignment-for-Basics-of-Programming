@@ -1,7 +1,13 @@
 // Question 5: Calculating Total Price in User's Cart
 
-function calculateTotalPrice() {
+function calculateTotalPrice(fruits) {
   // เริ่มเขียนโค้ดตรงนี้
+ let totalPrice = 0
+ for(let index in fruits ){
+    console.log(index)
+    totalPrice = totalPrice + fruits[index].price*fruits[index].quantity
+ }
+ return totalPrice
 }
 
 // ตัวอย่างการใช้งาน
@@ -13,3 +19,5 @@ const cart = [
 ];
 
 console.log(calculateTotalPrice(cart)); // ผลลัพธ์จากการ Execute ตัว Function จะต้องได้: 50
+
+//Done

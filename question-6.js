@@ -2,8 +2,11 @@
 
 function filterInStockProducts(products) {
   // เริ่มเขียนโค้ดตรงนี้
+  // return products.filter(function(product){
+  //   return product.quantity >0
+  // })
+  return products.filter(product=>product.quantity>0)
 }
-
 // ตัวอย่างการใช้งาน
 const products = [
   { name: "apple", quantity: 2 },
@@ -14,3 +17,5 @@ const products = [
 console.log(filterInStockProducts(products));
 // ผลลัพธ์ที่ได้จากการ Execute Function คือ
 // [{ name: "apple", quantity: 2 }, { name: "orange", quantity: 5 }]
+
+//Done
